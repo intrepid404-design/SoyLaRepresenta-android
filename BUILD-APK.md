@@ -10,5 +10,5 @@
 7. Click "locate" in the popup: the file is `app-debug.apk`.
 8. Copy it to your phone, open it, and allow installs from unknown sources.
 
-Note: this simple version may not allow the microphone or file upload inside
-the Android app. Use the browser version for those.
+The app supports the microphone ("Go live"), audio file uploads and downloads.
+The first time you use the mic, Android asks for permission: tap Allow.
