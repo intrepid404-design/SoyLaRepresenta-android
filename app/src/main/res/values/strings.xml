@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Soy la Representa</string>
+    <!-- app_url comes from app.url in local.properties (see app/build.gradle.kts). -->
+</resources>

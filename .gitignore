@@ -1,0 +1,24 @@
+# Build outputs and caches (rebuilt on every computer, no need to share)
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Settings that only make sense on this computer
+local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Secrets: never upload these
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env
